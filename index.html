@@ -3,6 +3,7 @@
 <title>السلطان · كل التطبيقات</title>
 <meta name="description" content="كل تطبيقات السلطان في مكان واحد: تكنولوجيا وإنجليزي ورياضيات ودراسات اجتماعية، شرح من كتاب الوزارة بالمصري، من غير حساب ولا تسجيل دخول.">
 <meta name="theme-color" content="#075A5C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23075A5C'/%3E%3Cpath d='M9 21l4-10 3 7 3-7 4 10' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <meta property="og:title" content="السلطان · كل التطبيقات"><meta property="og:description" content="كل تطبيقات المنهج في مكان واحد. من غير حساب ولا تسجيل دخول."><meta property="og:type" content="website">
 <style>
 *{box-sizing:border-box}
@@ -33,6 +34,7 @@ body{margin:0;background:#E9EFEF;font-family:"Tajawal","Noto Kufi Arabic","Segoe
 .app .meta span{background:#F1F5F9;border:1px solid #e2e8f0;color:#334155;border-radius:999px;padding:3px 9px;font-size:11.5px;font-weight:700}
 .app .btn{margin-top:auto;display:block;text-align:center;background:linear-gradient(135deg,#075A5C,#043A3B);color:#fff;text-decoration:none;border-radius:12px;padding:12px;font-size:14px;font-weight:900}
 .app .btn:active{opacity:.9}
+.app .actions{display:flex;flex-direction:column;gap:10px}
 .app .mini{display:flex;gap:8px;flex-wrap:wrap}
 .app .mini a{flex:1 1 0;min-width:130px;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#F8FAFA;border:1px solid #dbe4e4;color:#075A5C;text-decoration:none;border-radius:11px;padding:9px 8px;font-size:12.5px;font-weight:800}
 .app .mini a svg{width:15px;height:15px;flex:none;color:#B45309}
@@ -47,6 +49,11 @@ body{margin:0;background:#E9EFEF;font-family:"Tajawal","Noto Kufi Arabic","Segoe
 }
 @media (min-width:1100px){
  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .app.feature{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"head actions" "desc actions";grid-template-rows:auto 1fr;column-gap:26px;align-items:start}
+ .app.feature .head{grid-area:head}
+ .app.feature .desc{grid-area:desc;max-width:52ch}
+ .app.feature .actions{grid-area:actions;align-self:center}
+ .app.feature .btn{margin-top:0}
 }
 </style></head><body>
 <header class="appbar"><span class="dot" aria-hidden="true"></span><div class="abtitle">السلطان · كل التطبيقات</div></header>
@@ -63,9 +70,11 @@ body{margin:0;background:#E9EFEF;font-family:"Tajawal","Noto Kufi Arabic","Segoe
   <article class="app feature">
    <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div><h2>تكنولوجيا تانية إعدادي</h2><div class="grade">الصف الثاني الإعدادي · الترم الأول</div></div></div>
    <p class="desc">منهج الكمبيوتر والـICT كامل: وحدتين و٨ دروس بالشرح من الكتاب، وبنك أسئلة، وامتحان تجريبي بالشكل الرسمي.</p>
+   <div class="actions">
    <div class="meta"><span>٢ وحدات</span><span>٨ دروس</span><span>٢٢٩ سؤال</span></div>
    <a class="btn" href="https://sultansoliman.github.io/sultan-tech-prep2/">افتح التطبيق ←</a>
    <div class="mini"><a href="https://sultansoliman.github.io/sultan-tech-prep2/bank.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.3 2.4c-.7.3-.9.8-.9 1.5"/><circle cx="12" cy="16.6" r=".7" fill="currentColor" stroke="none"/></svg><span>بنك الأسئلة</span></a><a href="https://sultansoliman.github.io/sultan-tech-prep2/exam.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.2V12l3.2 2"/></svg><span>الامتحان التجريبي</span></a></div>
+   </div>
   </article>
 
   <article class="app">
