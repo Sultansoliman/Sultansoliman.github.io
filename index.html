@@ -1,10 +1,10 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>السلطان · كل التطبيقات</title>
-<meta name="description" content="كل تطبيقات السلطان في مكان واحد: تكنولوجيا وإنجليزي ورياضيات ودراسات اجتماعية، شرح من كتاب الوزارة بالمصري، من غير حساب ولا تسجيل دخول.">
+<title>منصة السلطان التعليمية</title>
+<meta name="description" content="منصة السلطان التعليمية: شرح من كتاب الوزارة بالمصري، وأسئلة بتصحح نفسها. تانية إعدادي وتالتة ابتدائي، من غير حساب ولا تسجيل.">
 <meta name="theme-color" content="#075A5C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23075A5C'/%3E%3Cpath d='M9 21l4-10 3 7 3-7 4 10' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<meta property="og:title" content="السلطان · كل التطبيقات"><meta property="og:description" content="كل تطبيقات المنهج في مكان واحد. من غير حساب ولا تسجيل دخول."><meta property="og:type" content="website">
+<meta property="og:title" content="منصة السلطان التعليمية"><meta property="og:description" content="شرح من كتاب الوزارة بالمصري، وأسئلة بتصحح نفسها. من غير حساب ولا تسجيل."><meta property="og:type" content="website">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -12,101 +12,120 @@ body{margin:0;background:#E9EFEF;font-family:"Tajawal","Noto Kufi Arabic","Segoe
 .appbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:8px;background:#043A3B;color:#fff;padding:10px 14px;font-size:13px;font-weight:800;box-shadow:0 2px 10px #00000026}
 .appbar .abtitle{flex:1;min-width:0;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.95}
 .appbar .dot{width:9px;height:9px;border-radius:999px;background:#1FB5B7;flex:none}
-.hero{background:linear-gradient(135deg,#075A5C,#043A3B);color:#fff;padding:26px 18px 28px}
+.hero{background:linear-gradient(135deg,#075A5C,#043A3B);color:#fff;padding:26px 18px 24px}
 .hero .in{max-width:1080px;margin:0 auto}
 .hero .kicker{font-size:12px;letter-spacing:.5px;opacity:.85}
-.hero h1{margin:8px 0 6px;font-size:clamp(21px,5.2vw,30px);font-weight:900;line-height:1.5}
-.hero .sub{font-size:clamp(13px,3.4vw,15px);opacity:.92;line-height:1.85;max-width:56ch}
-.hero .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
-.hero .chips span{background:#ffffff1f;border:1px solid #ffffff33;border-radius:999px;padding:4px 11px;font-size:11.5px;font-weight:700}
-.wrap{max-width:1080px;margin:0 auto;background:#F8F5EC;min-height:60vh;box-shadow:0 0 40px #0001;padding:16px 14px 34px}
-.lead{background:#EAF4F4;border-right:4px solid #075A5C;border-radius:12px;padding:11px 13px;font-size:14px;line-height:1.95;color:#0f3d3a}
-.grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
-.app{background:#fff;border:1px solid #e2ebeb;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 2px #0000000a}
-.app .head{display:flex;gap:11px;align-items:flex-start}
-.app .ico{width:44px;height:44px;border-radius:12px;background:#075A5C;color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
-.app .ico svg{width:23px;height:23px;display:block}
-.app .ico.amber{background:#B45309}
-.app h2{margin:0;font-size:16.5px;font-weight:900;color:#043A3B;line-height:1.5}
-.app .grade{font-size:11.5px;color:#0f766e;font-weight:800;margin-top:3px}
-.app .desc{font-size:13.5px;color:#475569;line-height:1.9;margin:0}
-.app .meta{display:flex;gap:6px;flex-wrap:wrap}
-.app .meta span{background:#F1F5F9;border:1px solid #e2e8f0;color:#334155;border-radius:999px;padding:3px 9px;font-size:11.5px;font-weight:700}
-.app .btn{margin-top:auto;display:block;text-align:center;background:linear-gradient(135deg,#075A5C,#043A3B);color:#fff;text-decoration:none;border-radius:12px;padding:12px;font-size:14px;font-weight:900}
-.app .btn:active{opacity:.9}
-.app .actions{display:flex;flex-direction:column;gap:10px}
-.app .mini{display:flex;gap:8px;flex-wrap:wrap}
-.app .mini a{flex:1 1 0;min-width:130px;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#F8FAFA;border:1px solid #dbe4e4;color:#075A5C;text-decoration:none;border-radius:11px;padding:9px 8px;font-size:12.5px;font-weight:800}
-.app .mini a svg{width:15px;height:15px;flex:none;color:#B45309}
-.foot{text-align:center;color:#94a3b8;font-size:11.5px;padding:20px 4px 0;line-height:1.9}
+.hero h1{margin:8px 0 8px;font-size:clamp(22px,5.4vw,32px);font-weight:900;line-height:1.45}
+.hero .sub{font-size:clamp(13px,3.3vw,15px);opacity:.92;line-height:1.9;max-width:56ch}
+.grades{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.grades a{display:inline-flex;align-items:center;gap:7px;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:800;background:#ffffff1f;border:1px solid #ffffff40;color:#fff}
+.grades a:hover{background:#ffffff33}
+.grades a[href="#g2"]{background:#F8F5EC;color:#075A5C;border-color:#F8F5EC;box-shadow:0 2px 10px #00000026}
+body:has(#g3:target) .grades a[href="#g2"]{background:#ffffff1f;color:#fff;border-color:#ffffff40;box-shadow:none}
+body:has(#g3:target) .grades a[href="#g3"]{background:#F8F5EC;color:#075A5C;border-color:#F8F5EC;box-shadow:0 2px 10px #00000026}
+.grades .n{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:#ffffff2e;font-size:11px;padding:0 5px}
+.grades a[href="#g2"] .n,body:has(#g3:target) .grades a[href="#g3"] .n{background:#075A5C1f;color:#075A5C}
+.wrap{max-width:1080px;margin:0 auto;background:#F8F5EC;min-height:60vh;box-shadow:0 0 40px #0001;padding:18px 14px 34px}
+.hint{font-size:13px;color:#64748b;margin:0 0 12px;line-height:1.9}
+.grade{display:none}
+#g2{display:block}
+#g3:target{display:block}
+#g3:target + #g2{display:none}
+.sec{font-size:12.5px;font-weight:800;color:#0f766e;margin:0 0 10px;letter-spacing:.2px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+.card{position:relative;background:#fff;border:1px solid #e2ebeb;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 2px #0000000a}
+.card:hover{border-color:#cfe0e0;box-shadow:0 3px 14px #075a5c14}
+.card .head{display:flex;gap:11px;align-items:flex-start}
+.card .ico{width:44px;height:44px;border-radius:12px;background:#075A5C;color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.card .ico svg{width:23px;height:23px;display:block}
+.card .ico.amber{background:#B45309}
+.card h3{margin:0;font-size:17px;font-weight:900;color:#043A3B;line-height:1.5}
+.card .gl{font-size:11.5px;color:#0f766e;font-weight:800;margin-top:3px}
+.card .desc{font-size:13.5px;color:#475569;line-height:1.9;margin:0}
+.card .meta{display:flex;gap:6px;flex-wrap:wrap}
+.card .meta span{background:#F1F5F9;border:1px solid #e2e8f0;color:#334155;border-radius:999px;padding:3px 9px;font-size:11.5px;font-weight:700}
+.card .open{margin-top:auto;display:block;text-align:center;background:linear-gradient(135deg,#075A5C,#043A3B);color:#fff;text-decoration:none;border-radius:12px;padding:12px;font-size:14px;font-weight:900}
+.card .open:active{opacity:.92}
+.card .open::after{content:"";position:absolute;inset:0;border-radius:16px}
+.card .mini{position:relative;z-index:1;display:flex;gap:8px;flex-wrap:wrap}
+.card .mini a{flex:1 1 0;min-width:130px;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#F8FAFA;border:1px solid #dbe4e4;color:#075A5C;text-decoration:none;border-radius:11px;padding:9px 8px;font-size:12.5px;font-weight:800}
+.card .mini a svg{width:15px;height:15px;flex:none;color:#B45309}
+.foot{text-align:center;color:#94a3b8;font-size:11.5px;padding:22px 4px 0;line-height:1.9}
 .foot .src{color:#a8b3bd;display:block;margin-top:4px}
 @media (min-width:760px){
  .appbar{padding:12px 20px;font-size:14px}
- .wrap{padding:20px 20px 40px}
+ .wrap{padding:22px 20px 40px}
+ .hero{padding:34px 20px 32px}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
- .app.feature{grid-column:span 2}
- .hero{padding:34px 20px 36px}
+ .grid.one{grid-template-columns:minmax(0,520px)}
 }
 @media (min-width:1100px){
- .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
- .app.feature{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"head actions" "desc actions";grid-template-rows:auto 1fr;column-gap:26px;align-items:start}
- .app.feature .head{grid-area:head}
- .app.feature .desc{grid-area:desc;max-width:52ch}
- .app.feature .actions{grid-area:actions;align-self:center}
- .app.feature .btn{margin-top:0}
+ .grid{gap:18px}
 }
 </style></head><body>
-<header class="appbar"><span class="dot" aria-hidden="true"></span><div class="abtitle">السلطان · كل التطبيقات</div></header>
+<header class="appbar"><span class="dot" aria-hidden="true"></span><div class="abtitle">منصة السلطان التعليمية</div></header>
 <div class="hero"><div class="in">
  <div class="kicker">السلطان · تطبيقات المنهج</div>
- <h1>كل التطبيقات في مكان واحد</h1>
- <div class="sub">كل تطبيق فيه شرح كامل من كتاب الوزارة، بالمصري، وبنك أسئلة بيتصحح على طول. من غير حساب ولا تسجيل دخول.</div>
- <div class="chips"><span>٥ تطبيقات</span><span>تانية إعدادي</span><span>تالتة ابتدائي</span><span>شغال على الموبايل</span></div>
+ <h1>منصة السلطان التعليمية</h1>
+ <div class="sub">شرح من كتاب الوزارة بالمصري، وأسئلة بتصحح نفسها. من غير حساب ولا تسجيل.</div>
+ <nav class="grades" aria-label="الصفوف">
+  <a href="#g2"><span>تانية إعدادي</span><span class="n">٤</span></a>
+  <a href="#g3"><span>تالتة ابتدائي</span><span class="n">١</span></a>
+ </nav>
 </div></div>
 <main class="wrap">
- <div class="lead">اختار التطبيق واضغط عليه، هيفتح على طول. كل حاجة بتشتغل من المتصفح، ومفيش أي بيانات بتتسجل عندنا ولا بتتبعت لأي مكان.</div>
- <div class="grid">
+ <p class="hint">اختار الصف من فوق، وبعدين اضغط على المادة اللي عايز تفتحها.</p>
 
-  <article class="app feature">
-   <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div><h2>تكنولوجيا تانية إعدادي</h2><div class="grade">الصف الثاني الإعدادي · الترم الأول</div></div></div>
-   <p class="desc">منهج الكمبيوتر والـICT كامل: وحدتين و٨ دروس بالشرح من الكتاب، وبنك أسئلة، وامتحان تجريبي بالشكل الرسمي.</p>
-   <div class="actions">
-   <div class="meta"><span>٢ وحدات</span><span>٨ دروس</span><span>٢٢٩ سؤال</span></div>
-   <a class="btn" href="https://sultansoliman.github.io/sultan-tech-prep2/">افتح التطبيق ←</a>
-   <div class="mini"><a href="https://sultansoliman.github.io/sultan-tech-prep2/bank.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.3 2.4c-.7.3-.9.8-.9 1.5"/><circle cx="12" cy="16.6" r=".7" fill="currentColor" stroke="none"/></svg><span>بنك الأسئلة</span></a><a href="https://sultansoliman.github.io/sultan-tech-prep2/exam.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.2V12l3.2 2"/></svg><span>الامتحان التجريبي</span></a></div>
-   </div>
-  </article>
+ <section id="g3" class="grade">
+  <h2 class="sec">مواد تالتة ابتدائي</h2>
+  <div class="grid one">
+   <article class="card">
+    <div class="head"><div class="ico amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10.4 5.2 8 4.2 4 4.2v14c4 0 6.4 1 8 2.6 1.6-1.6 4-2.6 8-2.6v-14c-4 0-6.4 1-8 2.6z"/><path d="M12 6.8v14"/></svg></div><div><h3>إنجليزي</h3><div class="gl">الصف الثالث الابتدائي · الترم الأول</div></div></div>
+    <p class="desc">شرح إنجليزي تالتة ابتدائي درس درس: الكلمات والقواعد والقطعة، ومراجعتين، وبنك أسئلة بيصحح على طول.</p>
+    <div class="meta"><span>٦ وحدات</span><span>مراجعتين</span><span>بنك أسئلة</span></div>
+    <a class="open" href="https://sultansoliman.github.io/sultan-english-primary3/">افتح التطبيق ←</a>
+   </article>
+  </div>
+ </section>
 
-  <article class="app">
-   <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H18v18H6.5A1.5 1.5 0 0 1 5 19.5z"/><path d="M18 16.5H6.5A1.5 1.5 0 0 0 5 18"/><path d="M9 7.5h5"/></svg></div><div><h2>إنجليزي تانية إعدادي</h2><div class="grade">الصف الثاني الإعدادي · الترم الأول</div></div></div>
-   <p class="desc">English للصف الثاني الإعدادي: ٦ وحدات بملخصاتها، وبنك أسئلة فيه أسئلة استماع بالصوت.</p>
-   <div class="meta"><span>٦ وحدات</span><span>ملخصات</span><span>استماع</span></div>
-   <a class="btn" href="https://sultansoliman.github.io/sultan-english/">افتح التطبيق ←</a>
-  </article>
+ <section id="g2" class="grade">
+  <h2 class="sec">مواد تانية إعدادي</h2>
+  <div class="grid">
+   <article class="card">
+    <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div><h3>تكنولوجيا</h3><div class="gl">الصف الثاني الإعدادي · الترم الأول</div></div></div>
+    <p class="desc">منهج الكمبيوتر والـICT كامل: وحدتين و٨ دروس بالشرح من الكتاب، وبنك أسئلة، وامتحان تجريبي بالشكل الرسمي.</p>
+    <div class="meta"><span>٢ وحدات</span><span>٨ دروس</span><span>٢٢٩ سؤال</span></div>
+    <a class="open" href="https://sultansoliman.github.io/sultan-tech-prep2/">افتح التطبيق ←</a>
+    <div class="mini">
+     <a href="https://sultansoliman.github.io/sultan-tech-prep2/bank.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.3 2.4c-.7.3-.9.8-.9 1.5"/><circle cx="12" cy="16.6" r=".7" fill="currentColor" stroke="none"/></svg><span>بنك الأسئلة</span></a>
+     <a href="https://sultansoliman.github.io/sultan-tech-prep2/exam.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.2V12l3.2 2"/></svg><span>الامتحان التجريبي</span></a>
+    </div>
+   </article>
 
-  <article class="app">
-   <div class="head"><div class="ico amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.8C10.4 5.2 8 4.2 4 4.2v14c4 0 6.4 1 8 2.6 1.6-1.6 4-2.6 8-2.6v-14c-4 0-6.4 1-8 2.6z"/><path d="M12 6.8v14"/></svg></div><div><h2>إنجليزي تالتة ابتدائي</h2><div class="grade">الصف الثالث الابتدائي · الترم الأول</div></div></div>
-   <p class="desc">شرح إنجليزي تالتة ابتدائي درس درس: الكلمات والقواعد والقطعة، ومراجعتين، وبنك أسئلة بيصحح على طول.</p>
-   <div class="meta"><span>٦ وحدات</span><span>مراجعتين</span><span>بنك أسئلة</span></div>
-   <a class="btn" href="https://sultansoliman.github.io/sultan-english-primary3/">افتح التطبيق ←</a>
-  </article>
+   <article class="card">
+    <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H18v18H6.5A1.5 1.5 0 0 1 5 19.5z"/><path d="M18 16.5H6.5A1.5 1.5 0 0 0 5 18"/><path d="M9 7.5h5"/></svg></div><div><h3>إنجليزي</h3><div class="gl">الصف الثاني الإعدادي · الترم الأول</div></div></div>
+    <p class="desc">English للصف الثاني الإعدادي: ٦ وحدات بملخصاتها، وبنك أسئلة فيه أسئلة استماع بالصوت.</p>
+    <div class="meta"><span>٦ وحدات</span><span>ملخصات</span><span>استماع</span></div>
+    <a class="open" href="https://sultansoliman.github.io/sultan-english/">افتح التطبيق ←</a>
+   </article>
 
-  <article class="app">
-   <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16L4 8z"/><path d="M8.5 16.6h3.2M8.5 13.4h5.4"/></svg></div><div><h2>رياضيات تانية إعدادي</h2><div class="grade">الصف الثاني الإعدادي · الترم الأول</div></div></div>
-   <p class="desc">الرياضيات كاملة: ٤ وحدات و١٧ درس، وبنك أسئلة على كل درس، وورقة ترم كاملة بتصحيح.</p>
-   <div class="meta"><span>٤ وحدات</span><span>١٧ درس</span><span>١٠٧٥ سؤال</span></div>
-   <a class="btn" href="https://sultansoliman.github.io/sultan-math/">افتح التطبيق ←</a>
-  </article>
+   <article class="card">
+    <div class="head"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16L4 8z"/><path d="M8.5 16.6h3.2M8.5 13.4h5.4"/></svg></div><div><h3>رياضيات</h3><div class="gl">الصف الثاني الإعدادي · الترم الأول</div></div></div>
+    <p class="desc">الرياضيات كاملة: ٤ وحدات و١٧ درس، وبنك أسئلة على كل درس، وورقة ترم كاملة بتصحيح.</p>
+    <div class="meta"><span>٤ وحدات</span><span>١٧ درس</span><span>١٠٧٥ سؤال</span></div>
+    <a class="open" href="https://sultansoliman.github.io/sultan-math/">افتح التطبيق ←</a>
+   </article>
 
-  <article class="app">
-   <div class="head"><div class="ico amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg></div><div><h2>دراسات اجتماعية تانية إعدادي</h2><div class="grade">الصف الثاني الإعدادي · الترم الأول</div></div></div>
-   <p class="desc">تاريخ وجغرافيا: ١١ درس بملخصات وجداول وخرائط، وبنك أسئلة فيه أسئلة خرائط.</p>
-   <div class="meta"><span>٤ وحدات</span><span>١١ درس</span><span>٨٢٣ سؤال</span></div>
-   <a class="btn" href="https://sultansoliman.github.io/sultan-history/">افتح التطبيق ←</a>
-  </article>
+   <article class="card">
+    <div class="head"><div class="ico amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg></div><div><h3>دراسات اجتماعية</h3><div class="gl">الصف الثاني الإعدادي · الترم الأول</div></div></div>
+    <p class="desc">تاريخ وجغرافيا: ١١ درس بملخصات وجداول وخرائط، وبنك أسئلة فيه أسئلة خرائط.</p>
+    <div class="meta"><span>٤ وحدات</span><span>١١ درس</span><span>٨٢٣ سؤال</span></div>
+    <a class="open" href="https://sultansoliman.github.io/sultan-history/">افتح التطبيق ←</a>
+   </article>
+  </div>
+ </section>
 
- </div>
- <div class="foot">السلطان · كل التطبيقات — مفيش حساب، مفيش تسجيل دخول، مفيش تتبع.
+ <div class="foot">منصة السلطان التعليمية — مفيش حساب، مفيش تسجيل، مفيش تتبع.
   <span class="src">المحتوى من كتب الوزارة، الترم الأول.</span></div>
 </main>
 </body></html>
