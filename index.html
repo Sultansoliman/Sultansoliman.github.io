@@ -84,6 +84,15 @@ body:has(#g3:target) .grades a[href="#g3"]{background:#F8F5EC;color:#075A5C;bord
 .nlink{display:inline-block;margin-top:5px;font-size:12px;font-weight:800;color:#075A5C;text-decoration:none;border-bottom:1px solid #075A5C33}
 .foot{text-align:center;color:#94a3b8;font-size:11.5px;padding:22px 4px 0;line-height:1.9}
 .contact{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0 0 20px}
+.foot-row{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:6px;max-width:780px;margin-inline:auto}
+.foot-txt{text-align:center}
+.foot-art{width:150px;flex:none;line-height:0}
+.foot-art svg{width:100%;height:auto;display:block}
+@media (min-width:700px){
+ .foot-row{flex-direction:row;justify-content:space-between;align-items:center;gap:24px}
+ .foot-txt{text-align:right}
+ .foot-art{width:178px}
+}
 .cbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#075A5C,#043A3B);color:#fff;text-decoration:none;border-radius:12px;padding:12px 22px;font-size:14px;font-weight:900;line-height:1.2;box-shadow:0 3px 12px #075a5c2e;max-width:100%}
 .cbtn:hover{box-shadow:0 4px 16px #075a5c3d}
 .cbtn:active{opacity:.92}
@@ -220,8 +229,33 @@ body:has(#g3:target) .grades a[href="#g3"]{background:#F8F5EC;color:#075A5C;bord
    </a>
    <span class="cnote">سؤال غلط أو مشكلة فنية؟ اكتبهولنا وهنتصفحه في أقرب تحديث.</span>
   </div>
-  منصة السلطان التعليمية — مفيش حساب، مفيش تسجيل، مفيش تتبع.
-  <span class="src">المحتوى من كتب الوزارة، الترم الأول.</span>
+  <div class="foot-row">
+   <div class="foot-txt">
+    منصة السلطان التعليمية — مفيش حساب، مفيش تسجيل، مفيش تتبع.
+    <span class="src">المحتوى من كتب الوزارة، الترم الأول.</span>
+   </div>
+   <div class="foot-art" aria-hidden="true">
+    <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" focusable="false">
+     <circle cx="100" cy="94" r="78" fill="#E4EDEC"/>
+     <g stroke="#B45309" stroke-width="3" stroke-linecap="round" opacity=".9">
+      <path d="M100 30v-12"/>
+      <path d="M79 37l-8-9"/>
+      <path d="M121 37l8-9"/>
+     </g>
+     <circle cx="100" cy="60" r="24" fill="#FBF0DC" stroke="#B45309" stroke-width="3"/>
+     <path d="M92 65l4-9 4 9 4-9 4 9" fill="none" stroke="#075A5C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+     <path d="M89 81h22v7H89z" fill="#B45309"/>
+     <path d="M92 91h16v6H92z" fill="#043A3B"/>
+     <path d="M100 113c-16-9-31-11-46-9v40c15-2 30 0 46 9z" fill="#F8F5EC" stroke="#043A3B" stroke-width="2.8" stroke-linejoin="round"/>
+     <path d="M100 113c16-9 31-11 46-9v40c-15-2-30 0-46 9z" fill="#F8F5EC" stroke="#043A3B" stroke-width="2.8" stroke-linejoin="round"/>
+     <path d="M100 113v40" stroke="#043A3B" stroke-width="2.8"/>
+     <g stroke="#9FB6B4" stroke-width="2.2" stroke-linecap="round">
+      <path d="M64 122h27"/><path d="M64 133h27"/><path d="M64 144h19"/>
+      <path d="M109 122h27"/><path d="M109 133h27"/><path d="M109 144h19"/>
+     </g>
+    </svg>
+   </div>
+  </div>
  </div>
 </main>
 <script>
