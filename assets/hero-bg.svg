@@ -1,0 +1,11 @@
+<svg aria-hidden="true" viewBox="0 0 1920 400" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="400" fill="#0f5c56"></rect>
+<circle cx="250" cy="170" r="190" fill="#0b4f4a"></circle>
+<path d="M0 270 C200 400 520 390 800 350 C1000 320 1080 310 1300 350 C1550 400 1720 360 1920 240 L1920 400 L0 400Z" fill="#1b8a80"></path>
+<path d="M0 310 C220 420 520 405 800 368 C1050 325 1150 335 1350 370 C1600 405 1780 370 1920 290 L1920 400 L0 400Z" fill="#f7efdf"></path>
+<g fill="none" stroke="#7fc4b8" stroke-width="3" opacity="0.55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M572 78a24 24 0 0 1 14 43v12h-28v-12a24 24 0 0 1 14-43zM562 141h20M572 54v10M534 68l8 8M610 68l-8 8M524 103h11M609 103h11"></path>
+<ellipse cx="840" cy="106" rx="42" ry="16"></ellipse><ellipse cx="840" cy="106" rx="42" ry="16" transform="rotate(60 840 106)"></ellipse><ellipse cx="840" cy="106" rx="42" ry="16" transform="rotate(120 840 106)"></ellipse><circle cx="840" cy="106" r="5"></circle>
+<path d="M950 154l30-46q30-6 44 14q24-14 52 2l-30 50q-26-14-48 0q-18-20-48-20zM1024 122l-26 48M988 124l22 8M980 137l22 8M1034 126l24 6M1026 140l24 6"></path>
+</g>
+</svg>
