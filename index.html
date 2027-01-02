@@ -14,7 +14,7 @@ body{margin:0;background:var(--cream);font-family:"Tajawal","Noto Kufi Arabic","
 
 /* ===== الشريط العلوي ===== */
 .top{background:var(--g800);color:var(--cream)}
-.top-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 16px}
+.top-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:9px 16px}
 .brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--cream)}
 .brand svg{width:30px;height:30px;display:block;flex:none}
 .brand span{font-size:12.5px;font-weight:800;opacity:.9}
@@ -22,7 +22,9 @@ body{margin:0;background:var(--cream);font-family:"Tajawal","Noto Kufi Arabic","
 /* ===== الهيرو ===== */
 .hero{position:relative;overflow:hidden;background:linear-gradient(155deg,#12685C 0%,#0B4644 44%,#082F27 100%);color:var(--cream);padding:10px 16px 92px}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(640px 380px at 24% 14%,#3ED3B426,transparent 68%);pointer-events:none}
-.hero-in{position:relative;z-index:1;max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:16px;align-items:center}
+.hero-in{position:relative;z-index:1;max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:12px;align-items:center}
+.hero-lock{order:-1;display:flex;justify-content:center}
+.hero-lock svg{width:118px;height:auto;display:block;color:var(--cream)}
 .hero-txt{text-align:center}
 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;color:#EFD9A8}
 .kicker::before{content:"";width:26px;height:2px;border-radius:2px;background:var(--gold);flex:none}
@@ -37,11 +39,14 @@ body{margin:0;background:var(--cream);font-family:"Tajawal","Noto Kufi Arabic","
 .gb.sel{background:var(--cream);color:var(--ink);border-color:var(--cream);box-shadow:0 6px 18px #00000033}
 .hero-art{display:flex;justify-content:center}
 .hero-art svg{width:min(100%,430px);height:auto;display:block}
-@media(max-width:899px){.hero-art svg{width:min(84%,320px)}}
+@media(max-width:899px){.hero-art svg{width:min(78%,300px)}}
 .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:92px;display:block;z-index:0}
 @media(min-width:900px){
  .hero{padding:16px 20px 104px}
- .hero-in{grid-template-columns:1.02fr .98fr;gap:26px}
+ .hero-in{grid-template-columns:minmax(0,1.06fr) minmax(0,.95fr) 178px;gap:22px}
+ .hero h1{font-size:36px}
+ .hero-lock{order:0;justify-content:flex-start}
+ .hero-lock svg{width:172px}
  .hero-txt{text-align:right}
  .hero .sub{margin:0}
  .grades{justify-content:flex-start}
@@ -176,7 +181,6 @@ body.g3 .gb[href="#g3"]{background:var(--cream);color:var(--ink);border-color:va
    </g>
    <path d="M16 57.4q16 7.4 32 0" fill="none" stroke="#E0A93B" stroke-width="3" stroke-linecap="round"/>
   </svg>
-  <span>منصة السلطان التعليمية</span>
  </a>
 </div></header>
 
@@ -224,6 +228,24 @@ body.g3 .gb[href="#g3"]{background:var(--cream);color:var(--ink);border-color:va
     <g transform="rotate(13 84 168)"><rect x="78" y="58" width="12" height="110" rx="3" fill="#F1E7D2"/><path d="M78 58h12l-6-18z" fill="#DCCBA8"/><path d="M81 49h6l-3-9z" fill="#2A3B3F"/></g>
     <path d="M26 158 L100 158 L93 230 Q92 236 85 236 L41 236 Q34 236 33 230 Z" fill="#F1E7D2" stroke="#D5C4A0" stroke-width="2"/>
     <path d="M29 180 L97 180 L95 200 L31 200 Z" fill="#E0A93B" opacity=".9"/>
+   </svg>
+  </div>
+  <div class="hero-lock">
+   <svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="منصة السلطان التعليمية">
+    <g transform="translate(99 4) scale(1.6)">
+     <path d="M32 4 57 14.6 32 25.2 7 14.6z" fill="#E0A93B"/>
+     <path d="M21 19.4v6.4c0 2.4 4.9 4.3 11 4.3s11-1.9 11-4.3v-6.4" fill="#C9902E"/>
+     <path d="M57 14.6v10.2" stroke="#C9902E" stroke-width="2.6" stroke-linecap="round"/>
+     <circle cx="57" cy="27" r="2.7" fill="#C9902E"/>
+     <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 35.6c-5.4-3.5-12.2-4.7-19.4-3.7V52c7.2-1 14 .2 19.4 3.7"/>
+      <path d="M32 35.6c5.4-3.5 12.2-4.7 19.4-3.7V52c-7.2-1-14 .2-19.4 3.7"/>
+      <path d="M32 35.6v20.1"/>
+     </g>
+     <path d="M16 57.4q16 7.4 32 0" fill="none" stroke="#E0A93B" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <text x="150" y="168" text-anchor="middle" fill="currentColor" font-family="'Tajawal','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif" font-size="42" font-weight="800">منصة السلطان</text>
+    <text x="150" y="222" text-anchor="middle" fill="#E0A93B" font-family="'Tajawal','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif" font-size="42" font-weight="800">التعليمية</text>
    </svg>
   </div>
  </div>
