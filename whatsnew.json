@@ -1,0 +1,26 @@
+{
+  "updated": "2027-01-02",
+  "items": [
+    {
+      "date": "2027-01-02",
+      "tag": "جديد",
+      "title": "تطبيق التربية الدينية لتالتة ابتدائي",
+      "text": "٣ وحدات و٢١ درس بالشرح من كتاب الوزارة، مع بنك أسئلة وامتحان تجريبي.",
+      "href": "https://sultansoliman.github.io/sultan-religion-primary3/"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "تصحيح",
+      "title": "تصحيح مفاتيح الإجابة على نص القرآن",
+      "text": "اتظبطت إجابات أسئلة نص القرآن في بنك أسئلة الدين.",
+      "href": "https://sultansoliman.github.io/sultan-religion-primary3/bank.html"
+    },
+    {
+      "date": "2027-01-02",
+      "tag": "تنظيف",
+      "title": "شيل الأسئلة المكررة",
+      "text": "اتشالت الأسئلة المتكررة من بنك أسئلة الدين، فبقى ٢٢١ سؤال من غير تكرار.",
+      "href": "https://sultansoliman.github.io/sultan-religion-primary3/bank.html"
+    }
+  ]
+}
